@@ -1,0 +1,93 @@
+# OS-generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# Editor/IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.bak
+*.orig
+.project
+.classpath
+.settings/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+*.pid
+*.seed
+*.pid.lock
+
+# Dependency directories
+node_modules/
+vendor/
+.bundle/
+
+# Build artifacts
+dist/
+build/
+out/
+target/
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+*.dll
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg
+*.egg-info/
+.eggs/
+.venv/
+venv/
+env/
+.Python
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.cert
+*.p12
+secrets/
+
+# Coverage reports
+coverage/
+.coverage
+*.lcov
+.nyc_output/
+htmlcov/
+
+# Package manager lock files (optional - keep if you want reproducible installs)
+# package-lock.json
+# yarn.lock
+
+# Terraform
+*.tfstate
+*.tfstate.backup
+.terraform/
+
+# Docker
+.docker/
+
+# Compiled output
+*.class
+*.jar
+*.war
+*.ear
